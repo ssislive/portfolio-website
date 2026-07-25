@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sujal Srivastava — MERN Developer & Security Enthusiast</title>
+  <meta name="description" content="Sujal Srivastava — MERN Developer & Security Enthusiast based in Dehradun, India. Building fast, scalable, secure web applications." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="dd.ico" />
+
+  <!-- Prevent theme flash: apply saved theme before paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+        var theme = saved || (prefersLight ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       AURORA BACKGROUND BLOBS
+  ══════════════════════════════════════ -->
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+
+  <!-- ══════════════════════════════════════
+       NAV
+  ══════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-mark">◆</span> Sujal<span class="logo-dot">.</span>dev
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <a href="sujal resume.pdf" download class="nav-cta">Resume</a>
+      </li>
+    </ul>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" fill="currentColor"/>
+        <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="12" y1="2" x2="12" y2="4"/>
+          <line x1="12" y1="20" x2="12" y2="22"/>
+          <line x1="2" y1="12" x2="4" y2="12"/>
+          <line x1="20" y1="12" x2="22" y2="12"/>
+          <line x1="4.5" y1="4.5" x2="6" y2="6"/>
+          <line x1="18" y1="18" x2="19.5" y2="19.5"/>
+          <line x1="4.5" y1="19.5" x2="6" y2="18"/>
+          <line x1="18" y1="6" x2="19.5" y2="4.5"/>
+        </g>
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/>
+      </svg>
+    </button>
+  </nav>
+
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section id="hero" class="section hero">
+    <div class="hero-badge reveal">
+      <span class="pulse-dot"></span> Available for internships &amp; freelance
+    </div>
+
+    <h1 class="hero-name reveal">
+      Sujal<br />Srivastava
+    </h1>
+
+    <p class="hero-role reveal">
+      <span class="prompt">&gt;</span>
+      <span id="typewriter" class="typewriter"></span>
+      <span class="caret" aria-hidden="true"></span>
+    </p>
+
+    <p class="hero-desc reveal">
+      Building systems that scale. Breaking things to make them better.
+      Passionate about clean code, open source, and pushing the limits of
+      what's possible in the browser and beyond.
+    </p>
+
+    <div class="hero-ctas reveal">
+      <a href="sujal resume.pdf" download class="btn btn-primary">
+        Download Resume
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+
+    <div class="hero-status-card glass reveal">
+      <div class="status-item">
+        <span class="status-label">Based in</span>
+        <span class="status-value">Dehradun, India</span>
+      </div>
+      <span class="status-divider"></span>
+      <div class="status-item">
+        <span class="status-label">Focus</span>
+        <span class="status-value">MERN · Security</span>
+      </div>
+      <span class="status-divider"></span>
+      <div class="status-item">
+        <span class="status-label">Status</span>
+        <span class="status-value status-open">Open to work</span>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator reveal" aria-label="Scroll to explore">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span class="scroll-text">Scroll</span>
+    </a>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════ -->
+  <section id="about" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// whoami</span>
+      <h2 class="section-title">About me</h2>
+    </div>
+
+    <div class="about-grid">
+
+      <!-- Left: bio + stats -->
+      <div class="about-left">
+        <p class="about-text reveal">
+          Hey — I'm a <strong>MERN developer</strong> obsessed with
+          performance, security, and developer experience.
+          I've been writing code since I could type, and I never stopped.
+        </p>
+        <p class="about-text reveal">
+          I specialise in building <strong>fast, scalable web applications</strong>
+          with a strong focus on clean architecture and thoughtful UX.
+          When I'm not coding, I'm probably reading CVEs, playing CTFs,
+          or contributing to open source.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat-card glass reveal">
+            <div class="stat-num" data-count="5" data-suffix="+">0</div>
+            <div class="stat-label">Years coding</div>
+          </div>
+          <div class="stat-card glass reveal">
+            <div class="stat-num" data-count="4" data-suffix="+">0</div>
+            <div class="stat-label">Projects shipped</div>
+          </div>
+          <div class="stat-card glass reveal">
+            <div class="stat-num" data-count="4" data-suffix="+">0</div>
+            <div class="stat-label">Open source programs</div>
+          </div>
+          <div class="stat-card glass reveal">
+            <div class="stat-num" data-count="5" data-suffix="+">0</div>
+            <div class="stat-label">Hackathons</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: glass terminal card (nod to the old theme) -->
+      <div class="about-right reveal">
+        <div class="terminal-card glass">
+          <div class="terminal-bar">
+            <span class="t-dot red"></span>
+            <span class="t-dot amber"></span>
+            <span class="t-dot green"></span>
+            <span class="t-title">bash — about.json</span>
+          </div>
+          <div class="terminal-body" id="terminalBody">
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">cat about.json</span></div>
+            <div class="t-output"><span class="t-brace">{</span></div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"name"</span>: <span class="t-val">"Sujal Srivastava"</span>,</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"role"</span>: <span class="t-val">"MERN Developer"</span>,</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"location"</span>: <span class="t-val">"Dehradun, India"</span>,</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"status"</span>: <span class="t-val t-status">"open to work"</span>,</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"loves"</span>: [<span class="t-val">"clean APIs"</span>, <span class="t-val">"CTFs"</span>, <span class="t-val">"dark mode"</span>],</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"coffee"</span>: <span class="t-bool">true</span></div>
+            <div class="t-output"><span class="t-brace">}</span></div>
+            <div class="t-line">
+              <span class="t-prompt">$</span>
+              <input id="terminalInput" class="terminal-input" type="text"
+                     placeholder="type 'help' and press Enter…" autocomplete="off" aria-label="Terminal input" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       EXPERIENCE
+  ══════════════════════════════════════ -->
+  <section id="experience" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// experience.log</span>
+      <h2 class="section-title">Experience</h2>
+      <p class="section-desc">Roles and contributions that shaped my technical and leadership skills.</p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">June 2026 — July 2026</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Frontend Developer Intern</h3>
+          <p class="timeline-company">Code Alpha — Frontend Development Internship</p>
+          <ul class="timeline-bullets">
+            <li>Worked on projects using HTML, CSS, JavaScript, React, and Node.js</li>
+            <li>Created clean and interactive user interfaces</li>
+            <li>Improved UI/UX design skills by implementing modern layouts and interactive components</li>
+            <li>Built user-friendly and visually appealing websites</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Frontend</span>
+            <span class="chip">Web Development</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">May 2026 — Present</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Open Source Contributor — GSSOC 2026</h3>
+          <p class="timeline-company">GirlScript Summer of Code 2026</p>
+          <ul class="timeline-bullets">
+            <li>Active contributor on open-source projects, collaborating on real-world applications</li>
+            <li>Fixing issues and improving features through GitHub workflows</li>
+            <li>Passionate about clean code and frontend development</li>
+            <li>Building scalable solutions while working with the developer community</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Open Source</span>
+            <span class="chip">GitHub</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">April 2026 — May 2026</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Web Developer Intern</h3>
+          <p class="timeline-company">Pinnacle Lab — Web Development Internship</p>
+          <ul class="timeline-bullets">
+            <li>Developed responsive, user-friendly web applications using HTML, CSS and JavaScript</li>
+            <li>Worked on real-world projects including a portfolio website and an e-commerce platform</li>
+            <li>Improved UI/UX design skills by implementing modern layouts and interactive components</li>
+            <li>Collaborated on tasks and met project deadlines in a structured environment</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Full Stack</span>
+            <span class="chip">Web Development</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Jan 2026 — March 2026</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Open Source Contributor — Elite Coders</h3>
+          <p class="timeline-company">Elite Coders — Open Source Organization</p>
+          <ul class="timeline-bullets">
+            <li>Contributed to Elite Coders, working on various open-source projects with the developer community</li>
+            <li>Worked on real-world repositories using HTML, CSS, JavaScript and Tailwind</li>
+            <li>Improved code quality, fixed issues and enhanced UI components</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Open Source</span>
+            <span class="chip">GitHub</span>
+            <span class="chip">Collaboration</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Sep 2025 — Present</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Club Member</h3>
+          <p class="timeline-company">CodeGenX — Official Tech Club</p>
+          <ul class="timeline-bullets">
+            <li>Exploring real-world tech applications</li>
+            <li>Contributing to the tech community</li>
+            <li>Innovation &amp; growth mindset</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Real-world apps</span>
+            <span class="chip">Community</span>
+            <span class="chip">Innovation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Aug 2025 — Present</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Club Member</h3>
+          <p class="timeline-company">CSI DITU — Official Tech Club</p>
+          <ul class="timeline-bullets">
+            <li>Active participation in technical activities</li>
+            <li>Collaboration and teamwork</li>
+            <li>Skill development and learning</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Teamwork</span>
+            <span class="chip">Skills</span>
+            <span class="chip">Learning</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════ -->
+  <section id="skills" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// skills/</span>
+      <h2 class="section-title">Tech stack</h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-group glass reveal">
+        <h3 class="skill-group-title">Languages</h3>
+        <div class="skill-badges">
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/c.svg" alt="C" />
+            C
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/openjdk.svg" alt="Java" />
+            Java
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/javascript.svg" alt="JavaScript" />
+            JavaScript
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/python.svg" alt="Python" />
+            Python
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mysql.svg" alt="SQL" />
+            SQL
+          </span>
+        </div>
+      </div>
+
+      <div class="skill-group glass reveal">
+        <h3 class="skill-group-title">Frontend</h3>
+        <div class="skill-badges">
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/html5.svg" alt="HTML5" />
+            HTML
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/css3.svg" alt="CSS3" />
+            CSS
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tailwindcss.svg" alt="Tailwind CSS" />
+            Tailwind
+          </span>
+        </div>
+      </div>
+
+      <div class="skill-group glass reveal">
+        <h3 class="skill-group-title">Backend</h3>
+        <div class="skill-badges">
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/nodedotjs.svg" alt="Node.js" />
+            Node.js
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/express.svg" alt="Express" />
+            Express
+          </span>
+        </div>
+      </div>
+
+      <div class="skill-group glass reveal">
+        <h3 class="skill-group-title">Tools</h3>
+        <div class="skill-badges">
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/git.svg" alt="Git" />
+            Git
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg" alt="GitHub" />
+            GitHub
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════════ -->
+  <section id="projects" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// projects/</span>
+      <h2 class="section-title">Selected work</h2>
+      <p class="section-desc">Click any project for details.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card glass featured reveal"
+        data-name="Family Tree"
+        data-desc="A full-stack web application to visualize and manage family relationships. Features an interactive UI and robust backend architecture."
+        data-tags="React, Node.js, Full Stack"
+        data-github="https://github.com/ssislive/Family-Tree-Full-Stack-Project"
+        data-demo="https://houseoflala.vercel.app/"
+        tabindex="0" role="button" aria-label="View Family Tree details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_000 · 2026</span>
+          <span class="featured-badge">★ Featured</span>
+        </div>
+        <h3 class="project-name">Family Tree</h3>
+        <p class="project-desc">
+          A full-stack web application to visualize and manage family relationships.
+        </p>
+        <div class="project-tags">
+          <span class="chip">Full Stack</span>
+          <span class="chip">React</span>
+          <span class="chip">Node.js</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal"
+        data-name="Restaurant Management System"
+        data-desc="A Python Tkinter GUI application with SQLite database integration to manage restaurant orders, calculate bills, and store records efficiently. It simplifies billing, reduces manual errors, and demonstrates the use of Python for real-world desktop application development."
+        data-tags="Python, Tkinter, SQLite"
+        data-github="https://github.com/ssislive/Restaurant-management-system-Project-"
+        data-demo="https://www.linkedin.com/posts/sujalsri29_python-tkinter-sqlite-activity-7393555966832578561-0olR"
+        tabindex="0" role="button" aria-label="View Restaurant Management System details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_001 · 2025</span>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <h3 class="project-name">Restaurant Management System</h3>
+        <p class="project-desc">
+          Python Tkinter GUI with SQLite to manage orders, billing &amp; records — reducing manual errors.
+        </p>
+        <div class="project-tags">
+          <span class="chip">Python</span>
+          <span class="chip">Tkinter</span>
+          <span class="chip">SQLite</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal"
+        data-name="Portfolio Website"
+        data-desc="A personal developer portfolio showcasing projects, skills, and experience. Built with HTML, CSS, and JavaScript using a glassmorphism design with a dark/light theme toggle."
+        data-tags="HTML, CSS, JavaScript"
+        data-github="https://github.com/ssislive/Portfolio-Website-"
+        data-demo="https://ss-portfolio-dev.netlify.app/"
+        tabindex="0" role="button" aria-label="View Portfolio Website details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_002 · 2026</span>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <h3 class="project-name">Portfolio Website</h3>
+        <p class="project-desc">
+          A developer portfolio showcasing projects, skills, and experience with a glassmorphism UI &amp; theme toggle.
+        </p>
+        <div class="project-tags">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JS</span>
+        </div>
+      </article>
+
+      <article class="project-card glass featured reveal"
+        data-name="Eventora"
+        data-desc="Eventora is a modern event management web application with authentication, event discovery, team collaboration, admin operations, and notifications — all in one interface. Built with Vite, React, TypeScript and Tailwind CSS."
+        data-tags="Vite, React, TypeScript, Tailwind CSS"
+        data-github="https://github.com/ssislive/Eventora"
+        data-demo="https://voreven.netlify.app/"
+        tabindex="0" role="button" aria-label="View Eventora details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_003 · 2026</span>
+          <span class="featured-badge">★ Featured</span>
+        </div>
+        <h3 class="project-name">Eventora</h3>
+        <p class="project-desc">
+          A modern event-management web app — auth, discovery, team collaboration, admin ops &amp; notifications.
+        </p>
+        <div class="project-tags">
+          <span class="chip">React</span>
+          <span class="chip">TypeScript</span>
+          <span class="chip">Vite</span>
+          <span class="chip">Tailwind</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal"
+        data-name="Smart Attendance System"
+        data-desc="One of the few hardware–software projects in my portfolio — bridges embedded systems with real-world automation. RFID-based attendance system built with Arduino and C++."
+        data-tags="Arduino, C++, IoT, RFID"
+        data-github="https://github.com/ssislive/RFID-attendance-system"
+        data-demo="https://www.linkedin.com/posts/sujalsri29_arduino-rfid-embeddedsystems-activity-7451128829693042688-HsI1"
+        tabindex="0" role="button" aria-label="View Smart Attendance System details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_004 · 2026</span>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <h3 class="project-name">Smart Attendance System</h3>
+        <p class="project-desc">
+          A hardware–software project bridging embedded systems with real-world automation via RFID.
+        </p>
+        <div class="project-tags">
+          <span class="chip">Arduino</span>
+          <span class="chip">C++</span>
+          <span class="chip">IoT</span>
+          <span class="chip">RFID</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal"
+        data-name="Web Calculator"
+        data-desc="A versatile web calculator featuring basic arithmetic operations, currency exchange, unit conversions (length, weight, temperature), and time conversions — all wrapped in a sleek dark-themed interface with keyboard support."
+        data-tags="HTML, CSS, JavaScript"
+        data-github="https://github.com/ssislive/Web-calculator"
+        data-demo="https://sscalci.netlify.app/"
+        tabindex="0" role="button" aria-label="View Web Calculator details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_005 · 2026</span>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <h3 class="project-name">Web Calculator</h3>
+        <p class="project-desc">
+          Arithmetic, currency exchange, and unit/time conversions in a sleek dark UI with keyboard support.
+        </p>
+        <div class="project-tags">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JS</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section id="contact" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// ping contact</span>
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-desc">Let's build something together.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-info reveal">
+        <p class="contact-blurb">
+          Currently available for freelance work and full-time roles.
+          If you have a project that needs building or a problem that needs
+          solving — let's talk.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:sujal.srivastava29@gmail.com" class="contact-link glass">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="link-text">
+              <span class="link-label">Email</span>
+              sujal.srivastava29@gmail.com
+            </span>
+          </a>
+          <a href="https://github.com/ssislive" target="_blank" rel="noopener" class="contact-link glass">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A10.3 10.3 0 0 0 22 12.3C22 6.6 17.5 2 12 2z" fill="currentColor"/></svg>
+            </span>
+            <span class="link-text">
+              <span class="link-label">GitHub</span>
+              @ssislive
+            </span>
+          </a>
+          <a href="https://www.linkedin.com/in/sujalsri29" target="_blank" rel="noopener" class="contact-link glass">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4.98 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z" fill="currentColor"/></svg>
+            </span>
+            <span class="link-text">
+              <span class="link-label">LinkedIn</span>
+              Sujal Srivastava
+            </span>
+          </a>
+          <a href="sujal resume.pdf" download class="contact-link glass">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="link-text">
+              <span class="link-label">Resume</span>
+              Download PDF
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: glass contact form -->
+      <div class="contact-form-wrap reveal">
+        <div class="glass form-card">
+          <form class="contact-form" id="contactForm" action="https://formspree.io/f/your-id-here" method="POST">
+            <!-- TODO: replace action above with your Formspree endpoint ID.
+                 Without it, the form falls back to a mailto: link on submit. -->
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" type="text" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" type="email" name="email" placeholder="you@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">
+              Send message
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer>
+    <span>© 2026 Sujal Srivastava</span>
+    <span class="footer-heart">Code. Create. Innovate. </span>
+    <span>HTML · CSS · JS</span>
+  </footer>
+
+
+  <!-- ══════════════════════════════════════
+       PROJECT MODAL
+  ══════════════════════════════════════ -->
+  <div class="modal-backdrop" id="modal" aria-hidden="true">
+    <div class="modal-card glass" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+      <span class="modal-id" id="modalId"></span>
+      <h3 class="modal-name" id="modalName"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-links">
+        <a id="modalGithub" href="#" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A10.3 10.3 0 0 0 22 12.3C22 6.6 17.5 2 12 2z" fill="currentColor"/></svg>
+          View source
+        </a>
+        <a id="modalDemo" href="#" target="_blank" rel="noopener" class="btn btn-primary">
+          Live demo
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
