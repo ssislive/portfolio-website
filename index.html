@@ -5,10 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sujal Srivastava — Web Developer</title>
   <meta name="description" content="Sujal Srivastava is a web developer and Computer Science undergraduate at DIT University in Dehradun, Uttarakhand. Explore his projects and open-source contributions." />
-  <link rel="preload" href="fonts/latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="fonts/font.css" />
   <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="dd.ico" />
+  <link rel="icon" type="image/png" href="dd.ico" />
 
   <!-- Prevent theme flash: apply saved theme before paint -->
   <script>
@@ -23,332 +21,682 @@
   </script>
 </head>
 <body>
-  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="icons" aria-hidden="true">
-    <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
-    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A10.3 10.3 0 0 0 22 12.3C22 6.6 17.5 2 12 2z" fill="currentColor"/></symbol>
-    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.98 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z" fill="currentColor"/></symbol>
-    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="icon-phone" viewBox="0 0 24 24">
-      <path d="m7.6 3 2 5-2.2 2.3a15 15 0 0 0 6.3 6.3l2.3-2.2 5 2V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="icon-external" viewBox="0 0 24 24">
-      <path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-  </svg>
 
-  <nav class="nav" id="nav" aria-label="Main">
-    <div class="nav-inner">
-      <a href="#hero" class="nav-logo" aria-label="Sujal.dev home">
-        <svg viewBox="0 0 36 28" width="33" height="26" aria-hidden="true">
-          <path d="m10 7-8 7 8 7m16-14 8 7-8 7M21 3l-6 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        Sujal<span>.dev</span>
-      </a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-          <circle cx="12" cy="12" r="4" fill="currentColor"/>
-          <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="12" y1="2" x2="12" y2="4"/>
-            <line x1="12" y1="20" x2="12" y2="22"/>
-            <line x1="2" y1="12" x2="4" y2="12"/>
-            <line x1="20" y1="12" x2="22" y2="12"/>
-            <line x1="4.5" y1="4.5" x2="6" y2="6"/>
-            <line x1="18" y1="18" x2="19.5" y2="19.5"/>
-            <line x1="4.5" y1="19.5" x2="6" y2="18"/>
-            <line x1="18" y1="6" x2="19.5" y2="4.5"/>
-          </g>
-        </svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
-          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/>
-        </svg>
-      </button>
-      <a href="sujal%20resume.pdf" download="Sujal-Srivastava-Resume.pdf" class="btn nav-cta">
-        Resume <svg aria-hidden="true"><use href="#icon-download"/></svg>
-      </a>
-    </div>
+  <!-- ══════════════════════════════════════
+       AURORA BACKGROUND BLOBS
+  ══════════════════════════════════════ -->
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+
+  <!-- ══════════════════════════════════════
+       NAV
+  ══════════════════════════════════════ -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-mark">◆</span> Sujal<span class="logo-dot">.</span>dev
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <a href="sujal resume.pdf" download class="nav-cta">Resume</a>
+      </li>
+    </ul>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" fill="currentColor"/>
+        <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="12" y1="2" x2="12" y2="4"/>
+          <line x1="12" y1="20" x2="12" y2="22"/>
+          <line x1="2" y1="12" x2="4" y2="12"/>
+          <line x1="20" y1="12" x2="22" y2="12"/>
+          <line x1="4.5" y1="4.5" x2="6" y2="6"/>
+          <line x1="18" y1="18" x2="19.5" y2="19.5"/>
+          <line x1="4.5" y1="19.5" x2="6" y2="18"/>
+          <line x1="18" y1="6" x2="19.5" y2="4.5"/>
+        </g>
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/>
+      </svg>
+    </button>
   </nav>
 
-  <main>
-    <section id="hero" class="section hero" aria-labelledby="heroName">
-      <div class="hero-copy">
-        <p class="hero-status"><span aria-hidden="true"></span>Open to work</p>
-        <h1 class="hero-name" id="heroName">Sujal <span>Srivastava</span></h1>
-        <p class="hero-role">
-          <span class="prompt" aria-hidden="true">&gt;</span>
-          <span id="typewriter">Web Developer</span><span class="caret" aria-hidden="true"></span>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section id="hero" class="section hero">
+    <div class="hero-badge reveal">
+      <span class="pulse-dot"></span> Available for internships &amp; freelance
+    </div>
+
+    <h1 class="hero-name reveal">
+      Sujal<br />Srivastava
+    </h1>
+
+    <p class="hero-role reveal">
+      <span class="prompt">&gt;</span>
+      <span id="typewriter" class="typewriter"></span>
+      <span class="caret" aria-hidden="true"></span>
+    </p>
+
+    <p class="hero-desc reveal">
+      I’m a Computer Science undergraduate at DIT University.
+      I build responsive websites and full-stack applications with
+      JavaScript, Node.js, Express.js and databases.
+    </p>
+
+    <div class="hero-ctas reveal">
+      <a href="sujal resume.pdf" download class="btn btn-primary">
+        Download Resume
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+
+    <div class="hero-status-card glass reveal">
+      <div class="status-item">
+        <span class="status-label">Based in</span>
+        <span class="status-value">Dehradun, Uttarakhand</span>
+      </div>
+      <span class="status-divider"></span>
+      <div class="status-item">
+        <span class="status-label">Focus</span>
+        <span class="status-value">Web Development</span>
+      </div>
+      <span class="status-divider"></span>
+      <div class="status-item">
+        <span class="status-label">Status</span>
+        <span class="status-value status-open">Open to work</span>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator reveal" aria-label="Scroll to explore">
+      <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+      <span class="scroll-text">Scroll</span>
+    </a>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════ -->
+  <section id="about" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// whoami</span>
+      <h2 class="section-title">About me</h2>
+    </div>
+
+    <div class="about-grid">
+
+      <!-- Left: bio + stats -->
+      <div class="about-left">
+        <p class="about-text reveal">
+          I’m pursuing a <strong>B.Tech in Computer Science Engineering</strong>
+          at DIT University, Dehradun (Aug 2025 – May 2029).
+          My current CGPA is 8.3/10.
         </p>
-        <p class="hero-desc">
-          I’m a Computer Science undergraduate at DIT University.
-          I build responsive websites and full-stack applications with JavaScript, Node.js and Express.js.
+        <p class="about-text reveal">
+          I work on <strong>responsive design, UI/UX and REST APIs</strong>.
+          My certifications include Data Structures and Algorithms Fundamentals,
+          Web Development (HTML, CSS, JavaScript) and Introduction to Kali Linux Basics.
         </p>
-        <div class="hero-ctas">
-          <a href="#projects" class="btn btn-primary">
-            View projects
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 4v16m-7-7 7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-          <a href="#contact" class="btn btn-ghost">
-            <svg aria-hidden="true"><use href="#icon-mail"/></svg>
-            Get in touch
-          </a>
+
+        <div class="about-stats">
+          <div class="stat-card glass reveal">
+            <div class="stat-num" data-count="87" data-suffix="th">0</div>
+            <div class="stat-label">ECWoC ’26 rank</div>
+          </div>
+          <div class="stat-card glass reveal">
+            <div class="stat-num" data-count="50" data-suffix="+">0</div>
+            <div class="stat-label">DSA problems solved</div>
+          </div>
+          <div class="stat-card glass reveal">
+            <div class="stat-num" data-count="2" data-suffix="">0</div>
+            <div class="stat-label">Open source programs</div>
+          </div>
+          <div class="stat-card glass reveal">
+            <div class="stat-num" data-count="3" data-suffix="">0</div>
+            <div class="stat-label">Certifications</div>
+          </div>
         </div>
-        <div class="hero-links">
-          <a href="https://github.com/ssislive" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg aria-hidden="true"><use href="#icon-github"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/sujalsri29/" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg aria-hidden="true"><use href="#icon-linkedin"/></svg>
-          </a>
-          <a href="mailto:sujal.srivastava29@gmail.com" aria-label="Email Sujal">
-            <svg aria-hidden="true"><use href="#icon-mail"/></svg>
-          </a>
-          <span class="location">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-              <path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>
-            </svg>
-            Dehradun, Uttarakhand
+      </div>
+
+      <!-- Right: glass terminal card (nod to the old theme) -->
+      <div class="about-right reveal">
+        <div class="terminal-card glass">
+          <div class="terminal-bar">
+            <span class="t-dot red"></span>
+            <span class="t-dot amber"></span>
+            <span class="t-dot green"></span>
+            <span class="t-title">bash — about.json</span>
+          </div>
+          <div class="terminal-body" id="terminalBody">
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">cat about.json</span></div>
+            <div class="t-output"><span class="t-brace">{</span></div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"name"</span>: <span class="t-val">"Sujal Srivastava"</span>,</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"role"</span>: <span class="t-val">"Web Developer"</span>,</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"location"</span>: <span class="t-val">"Dehradun, Uttarakhand"</span>,</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"status"</span>: <span class="t-val t-status">"open to work"</span>,</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"concepts"</span>: [<span class="t-val">"Data structures"</span>, <span class="t-val">"Algorithms"</span>, <span class="t-val">"OOP"</span>],</div>
+            <div class="t-output">&nbsp;&nbsp;<span class="t-key">"coffee"</span>: <span class="t-bool">true</span></div>
+            <div class="t-output"><span class="t-brace">}</span></div>
+            <div class="t-line">
+              <span class="t-prompt">$</span>
+              <input id="terminalInput" class="terminal-input" type="text"
+                     placeholder="type 'help' and press Enter…" autocomplete="off" aria-label="Terminal input" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       EXPERIENCE
+  ══════════════════════════════════════ -->
+  <section id="experience" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// experience.log</span>
+      <h2 class="section-title">Experience</h2>
+      <p class="section-desc">Roles and contributions that shaped my technical and leadership skills.</p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">June 2026 — July 2026</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Frontend Developer Intern</h3>
+          <p class="timeline-company">Code Alpha — Frontend Development Internship</p>
+          <ul class="timeline-bullets">
+            <li>Worked on projects using HTML, CSS, JavaScript, React, and Node.js</li>
+            <li>Created clean and interactive user interfaces</li>
+            <li>Improved UI/UX design skills by implementing modern layouts and interactive components</li>
+            <li>Built user-friendly and visually appealing websites</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Frontend</span>
+            <span class="chip">Web Development</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">May 2026 — Aug 2026</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Open Source Contributor — GSSoC 2026</h3>
+          <p class="timeline-company">GirlScript Summer of Code 2026</p>
+          <ul class="timeline-bullets">
+            <li>Contributed to the Brownie-Bliss repository during GirlScript Summer of Code</li>
+            <li>Worked with other contributors on frontend development</li>
+            <li>Fixed issues and improved existing features</li>
+            <li>Used Git and GitHub to share changes with the team</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Open Source</span>
+            <span class="chip">GitHub</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">April 2026 — May 2026</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Web Developer Intern</h3>
+          <p class="timeline-company">Pinnacle Lab — Web Development Internship</p>
+          <ul class="timeline-bullets">
+            <li>Developed responsive, user-friendly web applications using HTML, CSS and JavaScript</li>
+            <li>Worked on real-world projects including a portfolio website and an e-commerce platform</li>
+            <li>Improved UI/UX design skills by implementing modern layouts and interactive components</li>
+            <li>Collaborated on tasks and met project deadlines in a structured environment</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Full Stack</span>
+            <span class="chip">Web Development</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Jan 2026 — Mar 2026</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Open Source Contributor — Elite Coders</h3>
+          <p class="timeline-company">Elite Coders — ECWoC ’26</p>
+          <ul class="timeline-bullets">
+            <li>Ranked 87th among 2,603 contributors</li>
+            <li>Solved 50+ data structures and algorithms problems during the program</li>
+            <li>Contributed to the SOUL_SENSE_EXAM repository on GitHub</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Open Source</span>
+            <span class="chip">GitHub</span>
+            <span class="chip">Collaboration</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">Sep 2025 — May 2026</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Event Coordinator</h3>
+          <p class="timeline-company">CodeGenX — Official Tech Club</p>
+          <ul class="timeline-bullets">
+            <li>Planned technology events for students with the CodeGenX team</li>
+            <li>Coordinated preparations with other club members</li>
+            <li>Helped run the events on the day</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Event Planning</span>
+            <span class="chip">Teamwork</span>
+            <span class="chip">Coordination</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-date">2025 — 2026</div>
+        <div class="timeline-card glass">
+          <h3 class="timeline-title">Team Member</h3>
+          <p class="timeline-company">CSI DITU — Official Tech Club</p>
+          <ul class="timeline-bullets">
+            <li>Supported technical activities at DIT University</li>
+            <li>Worked with other CSI DITU members on club initiatives</li>
+            <li>Developed technical skills through group activities</li>
+          </ul>
+          <div class="tag-row">
+            <span class="chip">Teamwork</span>
+            <span class="chip">Skills</span>
+            <span class="chip">Learning</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════ -->
+  <section id="skills" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// skills/</span>
+      <h2 class="section-title">Tech stack</h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-group glass reveal">
+        <h3 class="skill-group-title">Languages</h3>
+        <div class="skill-badges">
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/c.svg" alt="C" />
+            C
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/openjdk.svg" alt="Java" />
+            Java
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/javascript.svg" alt="JavaScript" />
+            JavaScript
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/python.svg" alt="Python" />
+            Python
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mysql.svg" alt="SQL" />
+            SQL
           </span>
         </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <img src="stack.svg" alt="" width="640" height="620" fetchpriority="high"/>
-      </div>
-      <a href="#about" class="scroll-indicator" aria-label="Scroll to About me">
-        <span class="scroll-mouse"></span>
-      </a>
-    </section>
 
-    <section id="about" class="section about-grid">
-      <div class="about-left">
-        <h2>About me</h2>
-        <p>I like seeing how a choice of data structure changes what someone can do on screen.
-          In my <a href="#projects">Family Tree app</a>, I used an N-ary tree to let people explore several generations on one canvas.</p>
-        <p>I’ve also worked with other developers through GirlScript Summer of Code and Elite Coders, and helped organise technology events at DIT University.</p>
-        <section id="education">
-          <h3>Education</h3>
-          <p class="university">DIT University, Dehradun</p>
-          <p>Bachelor of Technology in Computer Science Engineering</p>
-          <p class="education-meta">Aug 2025 – May 2029 <span>CGPA 8.3/10</span></p>
-        </section>
-      </div>
-      <div class="terminal-card glass">
-        <div class="terminal-bar">
-          <span class="t-dot red"></span><span class="t-dot amber"></span><span class="t-dot green"></span>
-          <span class="t-title">about.json</span>
-        </div>
-        <div class="terminal-body" id="terminalBody">
-          <div class="t-line"><span class="t-prompt">$</span> cat about.json</div>
-          <div class="t-output">{</div>
-          <div class="t-output"> &nbsp;<span class="t-key">"name"</span>: <span class="t-val">"Sujal Srivastava"</span>,</div>
-          <div class="t-output"> &nbsp;<span class="t-key">"role"</span>: <span class="t-val">"Web Developer"</span>,</div>
-          <div class="t-output"> &nbsp;<span class="t-key">"location"</span>: <span class="t-val">"Dehradun, Uttarakhand"</span>,</div>
-          <div class="t-output"> &nbsp;<span class="t-key">"university"</span>: <span class="t-val">"DIT University"</span>,</div>
-          <div class="t-output"> &nbsp;<span class="t-key">"focus"</span>: [<span class="t-val">"REST APIs"</span>, <span class="t-val">"Data structures"</span>]</div>
-          <div class="t-output">}</div>
-          <div role="log" id="terminalHistory" aria-label="Command history"></div>
-          <div class="t-line">
-            <span class="t-prompt">$</span>
-            <input id="terminalInput" class="terminal-input" type="text" placeholder="Type 'help' and press Enter" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Portfolio terminal. Type help and press Enter for commands."/>
-          </div>
+      <div class="skill-group glass reveal">
+        <h3 class="skill-group-title">Web Development</h3>
+        <div class="skill-badges">
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/html5.svg" alt="HTML5" />
+            HTML5 · CSS3
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/nodedotjs.svg" alt="Node.js" />
+            Node.js
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/express.svg" alt="Express" />
+            Express.js · REST APIs
+          </span>
         </div>
       </div>
-    </section>
 
-    <section id="projects" class="section">
-      <h2>Selected projects</h2>
-      <div class="projects-grid">
-        <article class="project-card glass featured">
-          <div>
-            <h3 class="project-name">Family Tree Web Application</h3>
-            <p class="project-desc">Explore generations of a family on a zoomable, animated canvas. I modelled the relationships with a custom N-ary tree.</p>
-            <p class="project-detail" hidden>I used depth-first and breadth-first search (DFS and BFS) to traverse the tree. A JWT-protected REST API restricts CRUD operations on nested family records to administrators. Turso stores the tree data.</p>
-            <p class="project-tags">HTML · CSS · JavaScript · Node.js · Express.js · Turso (LibSQL) · JWT</p>
-            <div class="project-actions">
-              <button class="show-details" aria-haspopup="dialog" aria-label="View Family Tree details">Details</button>
-              <a href="https://github.com/ssislive/Family-Tree-Full-Stack-Project" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
-              <a href="https://houseoflala.vercel.app/" target="_blank" rel="noopener">Live demo<svg aria-hidden="true"><use href="#icon-external"/></svg></a>
-            </div>
-          </div>
-          <svg class="tree" viewBox="0 0 350 220" aria-hidden="true">
-            <defs>
-              <g id="person">
-                <circle r="21" fill="var(--surface)" stroke="currentColor" stroke-width="1.5"/>
-                <circle cy="-5" r="5" fill="currentColor"/>
-                <path d="M-10 10a10 8 0 0 1 20 0Z" fill="currentColor"/>
-              </g>
-            </defs>
-            <path d="M175 38v74M70 112V84q0-10 10-10h190q10 0 10 10v28M70 112v42m-35 34v-24q0-10 10-10h50q10 0 10 10v24M280 112v42m-35 34v-24q0-10 10-10h50q10 0 10 10v24" fill="none" stroke="currentColor" stroke-width="1.6"/>
-            <use href="#person" x="175" y="33"/>
-            <g class="tree-middle">
-              <use href="#person" x="70" y="112"/><use href="#person" x="175" y="112"/><use href="#person" x="280" y="112"/>
-            </g>
-            <use href="#person" x="35" y="188"/><use href="#person" x="105" y="188"/>
-            <use href="#person" x="245" y="188"/><use href="#person" x="315" y="188"/>
-          </svg>
-        </article>
-
-        <article class="project-card glass">
-          <h3 class="project-name">Restaurant Management System</h3>
-          <p class="project-desc">A desktop app that lets restaurant staff enter orders, calculate bills and save records in one place.</p>
-          <p class="project-detail" hidden>I built the order screen in Tkinter and used SQLite to store each record. Automatic bill calculation saves staff from adding up each order by hand.</p>
-          <p class="project-tags">Python · Tkinter · SQLite</p>
-          <div class="project-actions">
-            <button class="show-details" aria-haspopup="dialog" aria-label="View Restaurant Management System details">Details</button>
-            <a href="https://github.com/ssislive/Restaurant-management-system-Project-" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
-          </div>
-        </article>
-
-        <article class="project-card glass">
-          <h3 class="project-name">Portfolio Website</h3>
-          <p class="project-desc">My responsive portfolio brings together my projects, technical skills and open-source experience.</p>
-          <p class="project-detail" hidden>I built this site with HTML, CSS and vanilla JavaScript. Visitors can switch between light and dark themes or explore my projects through the interactive terminal in the About section.</p>
-          <p class="project-tags">HTML · CSS · JavaScript</p>
-          <div class="project-actions">
-            <button class="show-details" aria-haspopup="dialog" aria-label="View Portfolio Website details">Details</button>
-            <a href="https://github.com/ssislive/Portfolio-Website-" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a>
-            <a href="https://ss-dev-ashy.vercel.app/" target="_blank" rel="noopener">Live site<svg aria-hidden="true"><use href="#icon-external"/></svg></a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" class="section">
-      <h2>Leadership &amp; open source</h2>
-      <div class="timeline">
-        <article class="timeline-item">
-          <p class="timeline-date">May 2026 – Aug 2026</p>
-          <div>
-            <h3>GirlScript Summer of Code</h3>
-            <p class="timeline-role">Open-Source Contributor</p>
-            <p>I contributed to <a href="https://github.com/ssislive/Brownie-Bliss" target="_blank" rel="noopener">Brownie-Bliss</a> on GitHub during the summer program.</p>
-          </div>
-        </article>
-        <article class="timeline-item">
-          <p class="timeline-date">Jan 2026 – Mar 2026</p>
-          <div>
-            <h3>Elite Coders</h3>
-            <p class="timeline-role">Open-Source Contributor · ECWoC ’26</p>
-            <p>I ranked <strong>87th among 2,603 contributors</strong> and solved <strong>50+ DSA problems</strong> during the program.
-              <a href="https://github.com/ssislive/SOUL_SENSE_EXAM" target="_blank" rel="noopener">View contribution</a></p>
-          </div>
-        </article>
-        <article class="timeline-item">
-          <p class="timeline-date">Sep 2025 – May 2026</p>
-          <div>
-            <h3>CodeGenX</h3>
-            <p class="timeline-role">Event Coordinator</p>
-            <p>I worked with the CodeGenX team to plan and run technology events for students.</p>
-          </div>
-        </article>
-        <article class="timeline-item">
-          <p class="timeline-date">2025 – 2026</p>
-          <div>
-            <h3>CSI DITU</h3>
-            <p class="timeline-role">Team Member</p>
-            <p>I helped fellow club members with technical activities and student initiatives.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="skills" class="section">
-      <h2>Technical skills</h2>
-      <dl class="skills-list">
-        <div><dt>Languages</dt><dd>C, Java, Python, JavaScript</dd></div>
-        <div><dt>Frontend</dt><dd>HTML5, CSS3, responsive design, UI/UX</dd></div>
-        <div><dt>Backend</dt><dd>Node.js, Express.js, REST APIs</dd></div>
-        <div><dt>Databases</dt><dd>MySQL, MongoDB, SQLite, Turso (LibSQL)</dd></div>
-        <div><dt>Concepts</dt><dd>Data structures, algorithms, object-oriented programming (OOP)</dd></div>
-        <div><dt>Tools</dt><dd>Git, GitHub, VS Code, Postman</dd></div>
-      </dl>
-    </section>
-
-    <section id="certifications" class="section">
-      <h2>Certifications</h2>
-      <ul>
-        <li>Data Structures and Algorithms Fundamentals</li>
-        <li>Web Development (HTML, CSS, JavaScript)</li>
-        <li>Introduction to Kali Linux Basics</li>
-      </ul>
-    </section>
-
-    <section id="contact" class="section">
-      <h2>Get in touch</h2>
-      <div class="contact-grid">
-        <div>
-          <p>Have an internship opportunity or a project in mind? I’d love to hear from you.</p>
-          <div class="contact-links">
-            <a href="mailto:sujal.srivastava29@gmail.com" class="contact-link">
-              <svg aria-hidden="true"><use href="#icon-mail"/></svg>
-              <span><span class="link-label">Email</span>sujal.srivastava29@gmail.com</span>
-            </a>
-            <a href="tel:+918604200290" class="contact-link">
-              <svg aria-hidden="true"><use href="#icon-phone"/></svg>
-              <span><span class="link-label">Phone</span>+91 86042 00290</span>
-            </a>
-            <a href="https://github.com/ssislive" target="_blank" rel="noopener" class="contact-link">
-              <svg aria-hidden="true"><use href="#icon-github"/></svg>
-              <span><span class="link-label">GitHub</span>@ssislive</span>
-            </a>
-            <a href="https://www.linkedin.com/in/sujalsri29/" target="_blank" rel="noopener" class="contact-link">
-              <svg aria-hidden="true"><use href="#icon-linkedin"/></svg>
-              <span><span class="link-label">LinkedIn</span>Sujal Srivastava</span>
-            </a>
-            <a href="sujal%20resume.pdf" download="Sujal-Srivastava-Resume.pdf" class="contact-link">
-              <svg aria-hidden="true"><use href="#icon-download"/></svg>
-              <span><span class="link-label">Resume</span>Download PDF</span>
-            </a>
-          </div>
+      <div class="skill-group glass reveal">
+        <h3 class="skill-group-title">Databases</h3>
+        <div class="skill-badges">
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/mysql.svg" alt="SQL" />
+            MySQL · MongoDB
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlite/sqlite-original.svg" alt="SQLite" />
+            SQLite · Turso
+          </span>
         </div>
+      </div>
+
+      <div class="skill-group glass reveal">
+        <h3 class="skill-group-title">Tools</h3>
+        <div class="skill-badges">
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/git.svg" alt="Git" />
+            Git · GitHub
+          </span>
+          <span class="skill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="VS Code" />
+            VS Code · Postman
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════════ -->
+  <section id="projects" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// projects/</span>
+      <h2 class="section-title">Selected work</h2>
+      <p class="section-desc">Click any project for details.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card glass featured reveal"
+        data-name="Family Tree"
+        data-desc="I built a custom N-ary tree to represent multiple generations and used DFS and BFS to traverse it. The animated canvas supports zooming. A JWT-protected REST API restricts CRUD operations on nested family records to administrators."
+        data-tags="HTML, CSS, JavaScript, Node.js, Express.js, Turso (LibSQL), JWT"
+        data-github="https://github.com/ssislive/Family-Tree-Full-Stack-Project"
+        data-demo="https://houseoflala.vercel.app/"
+        tabindex="0" role="button" aria-label="View Family Tree details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_000 · 2026</span>
+          <span class="featured-badge">★ Featured</span>
+        </div>
+        <h3 class="project-name">Family Tree</h3>
+        <p class="project-desc">
+          Explore generations of a family on a zoomable canvas backed by a custom N-ary tree.
+        </p>
+        <div class="project-tags">
+          <span class="chip">JavaScript</span>
+          <span class="chip">Turso (LibSQL)</span>
+          <span class="chip">Node.js</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal"
+        data-name="Restaurant Management System"
+        data-desc="I built a desktop application in Python and Tkinter for taking restaurant orders. It calculates each bill automatically and saves the order in SQLite, reducing the need for manual calculations and record keeping."
+        data-tags="Python, Tkinter, SQLite"
+        data-github="https://github.com/ssislive/Restaurant-management-system-Project-"
+        data-demo="https://www.linkedin.com/posts/sujalsri29_python-tkinter-sqlite-activity-7393555966832578561-0olR"
+        tabindex="0" role="button" aria-label="View Restaurant Management System details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_001 · 2025</span>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <h3 class="project-name">Restaurant Management System</h3>
+        <p class="project-desc">
+          A desktop app that takes restaurant orders, calculates bills and saves records in SQLite.
+        </p>
+        <div class="project-tags">
+          <span class="chip">Python</span>
+          <span class="chip">Tkinter</span>
+          <span class="chip">SQLite</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal"
+        data-name="Portfolio Website"
+        data-desc="I built a responsive portfolio with HTML, CSS and JavaScript to showcase my projects, technical skills and experience across devices."
+        data-tags="HTML, CSS, JavaScript"
+        data-github="https://github.com/ssislive/Portfolio-Website-"
+        data-demo="https://ss-dev-ashy.vercel.app/"
+        tabindex="0" role="button" aria-label="View Portfolio Website details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_002 · 2026</span>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <h3 class="project-name">Portfolio Website</h3>
+        <p class="project-desc">
+          My responsive portfolio brings together my projects, technical skills and experience.
+        </p>
+        <div class="project-tags">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JS</span>
+        </div>
+      </article>
+
+      <article class="project-card glass featured reveal"
+        data-name="Eventora"
+        data-desc="Eventora is a modern event management web application with authentication, event discovery, team collaboration, admin operations, and notifications — all in one interface. Built with Vite, React, TypeScript and Tailwind CSS."
+        data-tags="Vite, React, TypeScript, Tailwind CSS"
+        data-github="https://github.com/ssislive/Eventora"
+        data-demo="https://voreven.netlify.app/"
+        tabindex="0" role="button" aria-label="View Eventora details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_003 · 2026</span>
+          <span class="featured-badge">★ Featured</span>
+        </div>
+        <h3 class="project-name">Eventora</h3>
+        <p class="project-desc">
+          A modern event-management web app — auth, discovery, team collaboration, admin ops &amp; notifications.
+        </p>
+        <div class="project-tags">
+          <span class="chip">React</span>
+          <span class="chip">TypeScript</span>
+          <span class="chip">Vite</span>
+          <span class="chip">Tailwind</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal"
+        data-name="Smart Attendance System"
+        data-desc="One of the few hardware–software projects in my portfolio — bridges embedded systems with real-world automation. RFID-based attendance system built with Arduino and C++."
+        data-tags="Arduino, C++, IoT, RFID"
+        data-github="https://github.com/ssislive/RFID-attendance-system"
+        data-demo="https://www.linkedin.com/posts/sujalsri29_arduino-rfid-embeddedsystems-activity-7451128829693042688-HsI1"
+        tabindex="0" role="button" aria-label="View Smart Attendance System details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_004 · 2026</span>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <h3 class="project-name">Smart Attendance System</h3>
+        <p class="project-desc">
+          A hardware–software project bridging embedded systems with real-world automation via RFID.
+        </p>
+        <div class="project-tags">
+          <span class="chip">Arduino</span>
+          <span class="chip">C++</span>
+          <span class="chip">IoT</span>
+          <span class="chip">RFID</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal"
+        data-name="Web Calculator"
+        data-desc="A versatile web calculator featuring basic arithmetic operations, currency exchange, unit conversions (length, weight, temperature), and time conversions — all wrapped in a sleek dark-themed interface with keyboard support."
+        data-tags="HTML, CSS, JavaScript"
+        data-github="https://github.com/ssislive/Web-calculator"
+        data-demo="https://sscalci.netlify.app/"
+        tabindex="0" role="button" aria-label="View Web Calculator details">
+        <div class="project-top">
+          <span class="project-id">PROJECT_005 · 2026</span>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </div>
+        <h3 class="project-name">Web Calculator</h3>
+        <p class="project-desc">
+          Arithmetic, currency exchange, and unit/time conversions in a sleek dark UI with keyboard support.
+        </p>
+        <div class="project-tags">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JS</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section id="contact" class="section">
+    <div class="section-header reveal">
+      <span class="section-tag">// ping contact</span>
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-desc">Let's build something together.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-info reveal">
+        <p class="contact-blurb">
+          I’m available for internships and freelance web development.
+          Email me or call +91 86042 00290 to discuss a project or opportunity.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:sujal.srivastava29@gmail.com" class="contact-link glass">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="link-text">
+              <span class="link-label">Email</span>
+              sujal.srivastava29@gmail.com
+            </span>
+          </a>
+          <a href="https://github.com/ssislive" target="_blank" rel="noopener" class="contact-link glass">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A10.3 10.3 0 0 0 22 12.3C22 6.6 17.5 2 12 2z" fill="currentColor"/></svg>
+            </span>
+            <span class="link-text">
+              <span class="link-label">GitHub</span>
+              @ssislive
+            </span>
+          </a>
+          <a href="https://www.linkedin.com/in/sujalsri29" target="_blank" rel="noopener" class="contact-link glass">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4.98 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z" fill="currentColor"/></svg>
+            </span>
+            <span class="link-text">
+              <span class="link-label">LinkedIn</span>
+              Sujal Srivastava
+            </span>
+          </a>
+          <a href="sujal resume.pdf" download class="contact-link glass">
+            <span class="link-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="link-text">
+              <span class="link-label">Resume</span>
+              Download PDF
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: glass contact form -->
+      <div class="contact-form-wrap reveal">
         <div class="glass form-card">
-          <form class="contact-form" id="contactForm" action="mailto:sujal.srivastava29@gmail.com" method="post" enctype="text/plain">
+          <form class="contact-form" id="contactForm" action="https://formspree.io/f/your-id-here" method="POST">
+            <!-- TODO: replace action above with your Formspree endpoint ID.
+                 Without it, the form falls back to a mailto: link on submit. -->
             <div class="form-group">
               <label for="name">Name</label>
-              <input id="name" type="text" name="name" autocomplete="name" placeholder="Your name" required />
+              <input id="name" type="text" name="name" placeholder="Your name" required />
             </div>
             <div class="form-group">
               <label for="email">Email</label>
-              <input id="email" type="email" name="email" autocomplete="email" placeholder="you@email.com" required />
+              <input id="email" type="email" name="email" placeholder="you@email.com" required />
             </div>
             <div class="form-group">
               <label for="message">Message</label>
               <textarea id="message" name="message" placeholder="Tell me about your project…" required></textarea>
             </div>
             <button type="submit" class="btn btn-primary form-submit">
-              Open email draft
+              Send message
               <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
             </button>
-            <p class="form-status" id="formStatus" role="status" aria-live="polite">Review and send your message in your email app.</p>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>
-    </section>
-  </main>
 
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
   <footer>
     <span>© 2026 Sujal Srivastava</span>
-    <a href="#hero">Back to top ↑</a>
+    <span class="footer-heart">Code. Create. Innovate. </span>
+    <span>HTML · CSS · JS</span>
   </footer>
 
-  <dialog id="modal" class="modal-card" aria-labelledby="modalName">
-    <button class="modal-close" id="modalClose" aria-label="Close project details" autofocus>×</button>
-    <h2 id="modalName"></h2>
-    <p id="modalDesc"></p>
-    <p id="modalDetail"></p>
-    <p class="project-tags" id="modalTags"></p>
-    <div class="project-actions" id="modalLinks"></div>
-  </dialog>
+
+  <!-- ══════════════════════════════════════
+       PROJECT MODAL
+  ══════════════════════════════════════ -->
+  <div class="modal-backdrop" id="modal" aria-hidden="true">
+    <div class="modal-card glass" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+      <span class="modal-id" id="modalId"></span>
+      <h3 class="modal-name" id="modalName"></h3>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-tags" id="modalTags"></div>
+      <div class="modal-links">
+        <a id="modalGithub" href="#" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A10.3 10.3 0 0 0 22 12.3C22 6.6 17.5 2 12 2z" fill="currentColor"/></svg>
+          View source
+        </a>
+        <a id="modalDemo" href="#" target="_blank" rel="noopener" class="btn btn-primary">
+          Live demo
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
